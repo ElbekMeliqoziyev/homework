@@ -1,0 +1,47 @@
+---problem 1
+
+post = Post.objects.all()
+for i in post:
+    print(i.title)
+
+
+---problem 2
+
+Post.objects.filter(author = 'Ali')
+
+---problem 3
+
+book = Book.objects.filter(price__gt=100000)
+for i in book:
+    print(i.title, i.author)
+
+---problem 4
+
+for i in Book.objects.order_by('-created_at'):
+    print(i.title, i.author, i.created_at)
+
+---problem 5
+
+for i in Book.objects.order_by('-created_at')[:5]:
+    print(i.title, i.author, i.created_at)
+
+---problem 6
+
+Book.objects.count()
+
+---problem 7
+
+Book.objects.order_by('price')[0].price
+
+---problem 8
+
+Book.objects.order_by('-price')[0].price
+
+---problem 9
+
+Book.objects.filter(price__gt = 50000, author = 'Ali')
+
+---problem 10
+
+
+
